@@ -9,7 +9,7 @@ To start you shold install MessageBox.Avalonia Nuget package
 or download this repo.
 
 
-![ubuntu0.8.2](uploads/0f6ab03fffa4a941e3be77968f16b17d/ubuntu0.8.2.png)
+![ubuntu0.8.2](https://github.com/CreateLab/MessageBox.Avalonia/blob/master/Images/Custom.png)
 
 ![Api 0.9](https://gitlab.com/maindlab/messagebox.avalonia/-/wiki_pages/Api-0.9) [preview]
 

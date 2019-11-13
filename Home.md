@@ -11,6 +11,6 @@ or download this repo.
 
 ![ubuntu0.8.2](https://github.com/CreateLab/MessageBox.Avalonia/blob/master/Images/Custom.png)
 
-![Api 0.9](https://github.com/CreateLab/MessageBox.Avalonia/wiki/Api-0.9) [preview]
+[Api 0.9](https://github.com/CreateLab/MessageBox.Avalonia/wiki/Api-0.9) [preview]
 
-![Api 0.8.3](https://github.com/CreateLab/MessageBox.Avalonia/wiki/Api-0.8.3) [actual]
+[Api 0.8.3](https://github.com/CreateLab/MessageBox.Avalonia/wiki/Api-0.8.3) [actual]

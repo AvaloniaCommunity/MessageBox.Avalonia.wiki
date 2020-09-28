@@ -2,14 +2,6 @@
 
 Messagebox for AvaloniaUI
 
-To start you should install MessageBox.Avalonia Nuget package 
->   dotnet add package MessageBox.Avalonia 
-
-[![nuget](https://img.shields.io/badge/nuget-9-lightblue)](https://www.nuget.org/packages/MessageBox.Avalonia/0.9.0)
-or download this repo.
-
-
-![ubuntu0.8.2](https://github.com/CreateLab/MessageBox.Avalonia/blob/master/Images/Custom.png)
 
 [Api 0.9](https://github.com/CreateLab/MessageBox.Avalonia/wiki/Api-0.9) [actual]
 
